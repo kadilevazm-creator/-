@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Консалтинговые услуги в сфере социальной архитектуры и развития территорий. Эксперт Кадылева Жанна: междисциплинарный подход и продюсирование проектов.">
+    <meta name="keywords" content="социальная архитектура, развитие территорий, Кадылева Жанна, коммуникационные технологии, городское развитие">
+    <title>Социальная архитектура & Развитие территорий | Кадылева Жанна</title>
+    
+    <style>
+        :root {
+            --accent: #2563eb;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --white: #ffffff;
+            --border: #e5e7eb;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1, h2, h3 {
+            line-height: 1.2;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        /* Header */
+        header {
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            z-index: 100;
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.2rem;
+            letter-spacing: -0.5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 120px 0 80px;
+            background: var(--bg-light);
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 30px;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 40px;
+        }
+
+        /* Competencies - Zhanna Kadyleva */
+        .profile {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            border-radius: 20px;
+            filter: grayscale(100%);
+            transition: var(--transition);
+        }
+
+        .profile-img:hover {
+            filter: grayscale(0%);
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            padding: 40px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            border-color: var(--accent);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        /* FAQ */
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+            padding: 20px 0;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            display: none;
+            padding-top: 15px;
+            color: var(--text-light);
+        }
+
+        /* Contact Form */
+        .contact-box {
+            background: var(--bg-light);
+            padding: 60px;
+            border-radius: 24px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-family: inherit;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin: 20px 0;
+        }
+
+        .checkbox-group input {
+            width: auto;
+            margin-top: 4px;
+        }
+
+        /* Mobile Optimization (iPhone) */
+        @media (max-width: 768px) {
+            .profile { grid-template-columns: 1fr; }
+            section { padding: 60px 0; }
+            .hero h1 { font-size: 2rem; }
+            .contact-box { padding: 30px 20px; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">ЖАННА КАДЫЛЕВА</div>
+                <a href="#contacts" class="btn" style="padding: 8px 16px; font-size: 14px;">Связаться</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Проектируем смыслы для развития территорий</h1>
+                <p>Социальная архитектура и междисциплинарный консалтинг для государственных органов и социально-ориентированного бизнеса.</p>
+                <a href="#services" class="btn">Наши услуги</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Zhanna Kadyleva -->
+    <section id="about">
+        <div class="container">
+            <div class="profile">
+                <img src="https://via.placeholder.com/500x600" alt="Жанна Кадылева" class="profile-img">
+                <div>
+                    <h2 style="font-size: 2.5rem;">Кадылева Жанна</h2>
+                    <p><strong>Эксперт по социальной архитектуре и коммуникациям.</strong></p>
+                    <br>
+                    <p>Специализируется на создании устойчивых социальных экосистем. Основываясь на многолетнем опыте в продюсировании междисциплинарных проектов, Жанна внедряет технологии вовлечения жителей и стейкхолдеров в процессы развития городской среды.</p>
+                    <br>
+                    <ul style="list-style: none;">
+                        <li>— Лидер междисциплинарных команд</li>
+                        <li>— Эксперт в области социального проектирования</li>
+                        <li>— Модератор сложных городских процессов</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach -->
+    <section style="background: var(--bg-light);">
+        <div class="container" style="text-align: center; max-width: 800px;">
+            <h2>Наш подход</h2>
+            <p>Мы не просто строим объекты — мы создаем связи. Наш метод объединяет аналитику данных, социокультурные исследования и современные коммуникационные технологии для достижения измеримого социального эффекта.</p>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 50px;">Услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Социальное проектирование</h3>
+                    <p>Разработка концепций развития территорий с учетом интересов местных сообществ и бизнеса.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Территориальный брендинг</h3>
+                    <p>Формирование идентичности мест, создание стратегий продвижения городов и регионов.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Продюсирование проектов</h3>
+                    <p>Полное сопровождение: от идеи и междисциплинарного исследования до реализации и оценки эффекта.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+        <div class="container" style="max-width: 800px;">
+            <h2 style="text-align: center;">Частые вопросы</h2>
+            <div class="faq-item">
+                <div class="faq-question">Кто является вашим основным заказчиком? <span>+</span></div>
+                <div class="faq-answer">Мы работаем с муниципальными администрациями, девелоперами и крупными фондами, реализующими ESG-проекты.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">В каких регионах вы работаете? <span>+</span></div>
+                <div class="faq-answer">География проектов охватывает всю территорию РФ и страны СНГ, возможна дистанционная работа над аналитической частью.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contacts">
+        <div class="container">
+            <div class="contact-box">
+                <h2 style="text-align: center;">Обсудить проект</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email для связи" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Краткое описание задачи"></textarea>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="policy" required>
+                        <label for="policy">Я согласен на обработку персональных данных в соответствии с ФЗ-152</label>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Отправить запрос</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 40px 0; border-top: 1px solid var(--border); text-align: center; color: var(--text-light); font-size: 14px;">
+        <div class="container">
+            <p>&copy; 2026 Кадылева Жанна. Социальная архитектура и развитие.</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion logic
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const answer = item.nextElementSibling;
+                const isVisible = answer.style.display === 'block';
+                
+                document.querySelectorAll('.faq-answer').forEach(a => a.style.display = 'none');
+                answer.style.display = isVisible ? 'none' : 'block';
+            });
+        });
+
+        // Form Handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо! Ваш запрос принят. Мы свяжемся с вами в ближайшее время.');
+            this.reset();
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
